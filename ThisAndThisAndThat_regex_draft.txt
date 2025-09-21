@@ -1,0 +1,8 @@
+ # Krok 1: Definicja wzorca regex z grupami przechwytującymi
+    # - ^\d{2}:\d{2}:\d{2} - Dopasowuje czas na początku linii, ale go nie przechwytuje.
+    # - ([A-Z]+) - Grupa 1: Przechwytuje poziom logu (np. "WARNING").
+    # - ([A-Z]) - Grupa 2: Przechwytuje literę kodu (np. "W").
+    # - (\d+) - Grupa 3: Przechwytuje numer kodu (np. "715").
+    # - "([^"]*)" - Grupa 4: Przechwytuje wiadomość w cudzysłowach.
+
+ #Wzorzec: r'^\d{2}:\d{2}:\d{2} ([A-Z]+) ([A-Z])(\d+) "([^"]*)"'
